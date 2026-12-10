@@ -23,7 +23,8 @@
           "surfaces",
           "delivery_unit",
           "status",
-          "reference"
+          "reference",
+          "layer"
         ],
         "properties": {
           "id": {
@@ -109,6 +110,12 @@
           "reference": {
             "type": "string",
             "pattern": "\\.md$"
+          },
+          "layer": {
+            "enum": [
+              "presentation",
+              "semantic"
+            ]
           }
         },
         "additionalProperties": false

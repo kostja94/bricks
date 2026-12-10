@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/component-reference.schema.json",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "components": [
     {
       "id": "footer",
@@ -15,7 +15,8 @@
       "reference": "../skills/component-builder/references/components/footer.md",
       "secondary_families": [
         "navigation"
-      ]
+      ],
+      "layer": "semantic"
     },
     {
       "id": "hero",
@@ -27,7 +28,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/hero.md"
+      "reference": "../skills/component-builder/references/components/hero.md",
+      "layer": "semantic"
     },
     {
       "id": "agent-workspace",
@@ -39,7 +41,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/agent-workspace.md"
+      "reference": "../skills/component-builder/references/components/agent-workspace.md",
+      "layer": "semantic"
     },
     {
       "id": "task-input",
@@ -51,7 +54,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/task-input.md"
+      "reference": "../skills/component-builder/references/components/task-input.md",
+      "layer": "semantic"
     },
     {
       "id": "conversation",
@@ -63,7 +67,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/conversation.md"
+      "reference": "../skills/component-builder/references/components/conversation.md",
+      "layer": "semantic"
     },
     {
       "id": "chat-panel",
@@ -75,7 +80,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/chat-panel.md"
+      "reference": "../skills/component-builder/references/components/chat-panel.md",
+      "layer": "semantic"
     },
     {
       "id": "author-bio",
@@ -87,7 +93,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/author-bio.md"
+      "reference": "../skills/component-builder/references/components/author-bio.md",
+      "layer": "semantic"
     },
     {
       "id": "faq-section",
@@ -102,7 +109,8 @@
       "reference": "../skills/component-builder/references/components/faq-section.md",
       "secondary_families": [
         "disclosure-overlay"
-      ]
+      ],
+      "layer": "semantic"
     },
     {
       "id": "logo",
@@ -114,7 +122,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/logo.md"
+      "reference": "../skills/component-builder/references/components/logo.md",
+      "layer": "presentation"
     },
     {
       "id": "comparison-table",
@@ -126,7 +135,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/comparison-table.md"
+      "reference": "../skills/component-builder/references/components/comparison-table.md",
+      "layer": "semantic"
     },
     {
       "id": "howto-section",
@@ -138,7 +148,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/howto-section.md"
+      "reference": "../skills/component-builder/references/components/howto-section.md",
+      "layer": "semantic"
     },
     {
       "id": "tabs",
@@ -150,7 +161,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/tabs.md"
+      "reference": "../skills/component-builder/references/components/tabs.md",
+      "layer": "presentation"
     },
     {
       "id": "accordion",
@@ -162,7 +174,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/accordion.md"
+      "reference": "../skills/component-builder/references/components/accordion.md",
+      "layer": "presentation"
     },
     {
       "id": "cta-section",
@@ -174,7 +187,11 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/cta-section.md"
+      "reference": "../skills/component-builder/references/components/cta-section.md",
+      "layer": "semantic",
+      "aliases": [
+        "FinalCTA"
+      ]
     },
     {
       "id": "newsletter-signup",
@@ -186,7 +203,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/newsletter-signup.md"
+      "reference": "../skills/component-builder/references/components/newsletter-signup.md",
+      "layer": "semantic"
     },
     {
       "id": "modal",
@@ -198,7 +216,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/modal.md"
+      "reference": "../skills/component-builder/references/components/modal.md",
+      "layer": "presentation"
     },
     {
       "id": "testimonials",
@@ -210,7 +229,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/testimonials.md"
+      "reference": "../skills/component-builder/references/components/testimonials.md",
+      "layer": "semantic"
     },
     {
       "id": "trust-signals",
@@ -222,7 +242,11 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/trust-signals.md"
+      "reference": "../skills/component-builder/references/components/trust-signals.md",
+      "layer": "semantic",
+      "aliases": [
+        "Trusted By"
+      ]
     },
     {
       "id": "card",
@@ -234,7 +258,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/card.md"
+      "reference": "../skills/component-builder/references/components/card.md",
+      "layer": "presentation"
     },
     {
       "id": "carousel",
@@ -249,7 +274,8 @@
       "reference": "../skills/component-builder/references/components/carousel.md",
       "secondary_families": [
         "layout-shell"
-      ]
+      ],
+      "layer": "presentation"
     },
     {
       "id": "grid",
@@ -262,7 +288,8 @@
       "delivery_unit": true,
       "status": "available",
       "reference": "../skills/component-builder/references/components/grid.md",
-      "shared_model": "collection-layout"
+      "shared_model": "collection-layout",
+      "layer": "presentation"
     },
     {
       "id": "list",
@@ -275,7 +302,8 @@
       "delivery_unit": true,
       "status": "available",
       "reference": "../skills/component-builder/references/components/list.md",
-      "shared_model": "collection-layout"
+      "shared_model": "collection-layout",
+      "layer": "presentation"
     },
     {
       "id": "masonry",
@@ -288,7 +316,8 @@
       "delivery_unit": true,
       "status": "available",
       "reference": "../skills/component-builder/references/components/masonry.md",
-      "shared_model": "collection-layout"
+      "shared_model": "collection-layout",
+      "layer": "presentation"
     },
     {
       "id": "breadcrumb",
@@ -300,7 +329,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/breadcrumb.md"
+      "reference": "../skills/component-builder/references/components/breadcrumb.md",
+      "layer": "semantic"
     },
     {
       "id": "navigation-menu",
@@ -312,7 +342,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/navigation-menu.md"
+      "reference": "../skills/component-builder/references/components/navigation-menu.md",
+      "layer": "semantic"
     },
     {
       "id": "sidebar",
@@ -327,7 +358,8 @@
       "reference": "../skills/component-builder/references/components/sidebar.md",
       "secondary_families": [
         "layout-shell"
-      ]
+      ],
+      "layer": "semantic"
     },
     {
       "id": "table-of-contents",
@@ -339,7 +371,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/table-of-contents.md"
+      "reference": "../skills/component-builder/references/components/table-of-contents.md",
+      "layer": "semantic"
     },
     {
       "id": "social-share",
@@ -351,7 +384,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/social-share.md"
+      "reference": "../skills/component-builder/references/components/social-share.md",
+      "layer": "semantic"
     },
     {
       "id": "announcement-banner",
@@ -363,7 +397,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/announcement-banner.md"
+      "reference": "../skills/component-builder/references/components/announcement-banner.md",
+      "layer": "semantic"
     },
     {
       "id": "post-collection",
@@ -375,7 +410,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/post-collection.md"
+      "reference": "../skills/component-builder/references/components/post-collection.md",
+      "layer": "semantic"
     },
     {
       "id": "article-content-layout",
@@ -387,7 +423,8 @@
       ],
       "delivery_unit": true,
       "status": "available",
-      "reference": "../skills/component-builder/references/components/article-content-layout.md"
+      "reference": "../skills/component-builder/references/components/article-content-layout.md",
+      "layer": "semantic"
     },
     {
       "id": "cms-editor-workspace",
@@ -404,7 +441,115 @@
       "reference": "../skills/component-builder/references/components/cms-editor-workspace.md",
       "secondary_families": [
         "content-media"
+      ],
+      "layer": "semantic"
+    },
+    {
+      "id": "benefits",
+      "name": "Benefits",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "content-media",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/benefits.md",
+      "aliases": [
+        "Why Choose"
       ]
+    },
+    {
+      "id": "capabilities",
+      "name": "Capabilities",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "content-media",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/capabilities.md"
+    },
+    {
+      "id": "use-cases",
+      "name": "Use Cases",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "content-media",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/use-cases.md"
+    },
+    {
+      "id": "demo",
+      "name": "Demo",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "content-media",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/demo.md"
+    },
+    {
+      "id": "customer-stories",
+      "name": "Customer Stories",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "evidence-trust",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/customer-stories.md"
+    },
+    {
+      "id": "related-examples",
+      "name": "Related Examples",
+      "kind": "section",
+      "layer": "semantic",
+      "primary_family": "content-media",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/related-examples.md"
+    },
+    {
+      "id": "agent-composer",
+      "name": "Agent Composer",
+      "kind": "component",
+      "layer": "semantic",
+      "primary_family": "conversation-agent",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/agent-composer.md"
+    },
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "kind": "component",
+      "layer": "semantic",
+      "primary_family": "data-display",
+      "surfaces": [
+        "web"
+      ],
+      "delivery_unit": true,
+      "status": "available",
+      "reference": "../skills/component-builder/references/components/timeline.md"
     }
   ]
 }

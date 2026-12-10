@@ -29,3 +29,7 @@ Use the project's components, tokens, icons, naming, file organization, data acc
 Test the component where users encounter it. Check representative desktop and mobile sizes, keyboard operation, focus behavior, long content, missing content, loading or error states, and relevant automated tests.
 
 For visually significant work, inspect rendered screenshots. For interactive components, exercise the actual interaction rather than validating markup alone.
+
+## Layer and responsibility
+
+Read [component layers](../../component-builder/references/component-layers.md) to distinguish presentation mechanisms from semantic responsibilities and record their composition without forcing code extraction.

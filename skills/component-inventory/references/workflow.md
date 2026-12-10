@@ -33,3 +33,7 @@ Audit-only work does not require unrelated test suites. Do not claim visual, key
 ## Handoff
 
 Report saved document path, baseline, coverage, gaps and candidate questions. Duplicate assessment and cleanup consume this same document instead of maintaining a second full inventory. Project inventories stay in target projects; Bricks contains only generic method and templates, never private routes, credentials or client facts.
+
+## Layer and responsibility
+
+Read [component layers](../../component-builder/references/component-layers.md) to distinguish presentation mechanisms from semantic responsibilities and record their composition without forcing code extraction.

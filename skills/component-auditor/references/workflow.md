@@ -41,3 +41,7 @@ Capture relevant text/link/order and visual/interaction baselines. Migrate one r
 Validate real consumers across variants, locales, narrow/wide viewports, long/short content, absent media/links/CTA, keyboard/focus behavior and schema ownership as relevant. Fixtures may cover missing states without inventing production content. Run relevant project type/lint/tests/build checks; record baseline versus new failures. Logical checks are not visual or keyboard evidence.
 
 Update the project's component system document: decisions, canonical display and adapters, content source, consumers, status, commits, verification and unresolved exceptions. A successful build alone does not prove all consumers migrated or production deployed. Cleanup may follow only with explicit consumer evidence; do not make unrelated fixes part of consolidation.
+
+## Layer and responsibility
+
+Read [component layers](../../component-builder/references/component-layers.md) to distinguish presentation mechanisms from semantic responsibilities and record their composition without forcing code extraction.

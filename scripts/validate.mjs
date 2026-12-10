@@ -18,6 +18,7 @@ for (const component of catalog.components ?? []) {
 
   if (!["component", "section", "pattern", "workspace"].includes(component.kind)) errors.push(`Invalid kind for ${component.id}: ${component.kind}`);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(component.primary_family ?? "")) errors.push(`Invalid primary_family for ${component.id}`);
+  if (!["presentation", "semantic"].includes(component.layer)) errors.push(`Invalid layer for ${component.id}: ${component.layer}`);
   if (component.delivery_unit !== true) errors.push(`Catalog entry is not an independent delivery unit: ${component.id}`);
 
   const referencePath = path.resolve(path.dirname(catalogPath), component.reference);
