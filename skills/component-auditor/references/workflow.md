@@ -49,3 +49,7 @@ Validate real consumers across variants, locales, narrow/wide viewports, long/sh
 Close each migrated family by checking its editing owner and remaining style rules, not only its new imports. Where page copy and metadata or structured data describe the same facts, derive their projections from the existing content owner and retire obsolete snapshots. Do not redesign the entire content model as an incidental component change. Record intentionally retained compatibility boundaries and what would permit their removal.
 
 Update the project's component system document: decisions, canonical display and adapters, content source, consumers, status, commits, verification and unresolved exceptions. A successful build alone does not prove all consumers migrated or production deployed. Cleanup may follow only with explicit consumer evidence; do not make unrelated fixes part of consolidation.
+
+## Layer and responsibility
+
+Read [component layers](../../component-builder/references/component-layers.md) to distinguish presentation mechanisms from semantic responsibilities and record their composition without forcing code extraction.

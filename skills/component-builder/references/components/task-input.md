@@ -33,3 +33,7 @@ The task may continue on the same page, navigate to an application route, or ope
 ## Verify
 
 Exercise valid and invalid inputs, keyboard submission, paste behavior, loading, repeated submission, backend rejection, narrow layouts, long filenames or URLs, and each advertised input mode.
+
+## Agent composer boundary
+
+Use [Agent Composer](agent-composer.md) when instruction/context composition starts or continues an agent conversation. Do not rename a bounded generator Task Input just because its visual shell resembles a chat box.

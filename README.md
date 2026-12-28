@@ -178,3 +178,7 @@ Validation checks catalog IDs and classification fields, component reference fil
 ## License
 
 [MIT](LICENSE)
+
+## Presentation and semantic layers
+
+Catalog entries declare `layer` independently of `kind` and family. [Component layers and common semantic responsibilities](skills/component-builder/references/component-layers.md) owns the distinction, composition rules and examples. A layer is not an instruction to split code or add every section to every page.

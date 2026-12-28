@@ -18,3 +18,7 @@ Identify the uncertainty first, then choose evidence the target audience can ver
 ## Verify
 
 Check authorization, expiry, source links, claim wording, contrast, accessible names, mobile density, and whether the evidence addresses the nearby decision.
+
+## Trusted By
+
+TrustedBy is the relationship/logo-list use of this contract, not a second generic reference. Declare what each relationship means (customer, partner, integration or certification); only use a customer-trust heading for verified customer relationships. Testimonials owns quotes; Customer Stories owns adoption narratives and results.

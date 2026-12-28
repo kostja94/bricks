@@ -18,3 +18,7 @@ Choose the action, destination, commitment level, supporting proof, placement, a
 ## Verify
 
 Check destination or action success, loading and failure, keyboard focus, analytics ownership, mobile fit, long translations, and consistency with surrounding claims.
+
+## Final CTA
+
+FinalCTA identifies the page-closing use of this contract, distinct from inline actions. Reuse the project CTA implementation or composition where appropriate; placement alone does not require a second display component.
