@@ -22,7 +22,7 @@ Generate or refresh a component system document before handing off to duplicate 
 
 Provide both page-to-component and component-to-page tables. Page-group aliases must expand to the actual inventory; avoid repeated long route lists. Summarize high-level components in the main document and use appendices or generated tables for large primitive/subcomponent inventories. All discovered implementations need consumers, retained-library status, or an unresolved explanation.
 
-Record counts with definitions: files, named components, inline blocks, route templates and instances are different quantities. Hooks, types, ordinary functions, third-party internals and icons must have explicit inclusion rules. Component counts are never duplicate counts.
+Record counts with definitions: files, named components, inline blocks, route templates and instances are different quantities. Hooks, types, ordinary functions, third-party internals and icons must have explicit inclusion rules. Component counts are never duplicate counts. Include the number and location of independent editing owners for shared display families, style rules maintained by page or domain, and migration-only adapters where these explain maintenance complexity; do not replace consumer evidence with a single complexity score.
 
 ## Verify and maintain
 

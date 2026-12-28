@@ -36,6 +36,10 @@ Include primitives and file-local implementations in an appendix when large. Exp
 
 Record responsibility, supported variants, optional fields, content ownership, responsive order, accessibility and structured-data ownership. Distinguish existing behavior, confirmed contract and unresolved drift. Include source locations for evidence.
 
+## Simplification target
+
+When consolidation is in scope, record the shared editing owners to preserve or establish, domain adapters and interactive workspaces to retain, parallel styles or compatibility layers to retire, and measurable completion evidence. If comparing a reference project, separate reusable principles from its domain-specific choices and remaining debt. Keep the detailed migration decisions in the table below.
+
 ## Decisions and optimization progress
 
 | Semantic family | Status | Decision and rationale | Canonical / adapters | Consumer migration | Verification / commit | Exceptions and next step |

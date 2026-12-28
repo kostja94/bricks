@@ -12,7 +12,7 @@ For each candidate record original responsibility, replacement if any, direct/in
 
 No static import makes a component a candidate. Framework routing, dynamic registries and public exports can keep it active. Explicitly retained base libraries remain unless the task authorizes trimming them. Keep unresolved candidates with concrete missing evidence.
 
-File-level deletion needs at least two independent evidence types, such as entry reachability plus exact consumer search, or a verified replacement history plus current registry/content checks. A passing build alone does not prove no runtime consumer. Distinguish no active page usage from no supported package consumer.
+File-level deletion needs at least two independent evidence types, such as entry reachability plus exact consumer search, or a verified replacement history plus current registry/content checks. When an automated diagnostic identifies an unused inner binding, apply that evidence to its declaration rather than deleting the enclosing component or file. Recheck expected exports and real consumers after the bounded removal. A passing build alone does not prove no runtime consumer. Distinguish no active page usage from no supported package consumer.
 
 ## Remove in bounded batches
 
