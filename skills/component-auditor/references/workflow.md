@@ -20,6 +20,12 @@ After establishing responsibility, use [recognizable component naming](../../com
 
 If project rules, recorded decisions or implementation evidence conflict, record the competing positions and their source/version. Preserve the conflicting implementations and seek resolution for that family rather than silently selecting one; continue unaffected analysis or authorized work.
 
+### Audit article media across boundaries
+
+For each affected placement, follow one reader task from the authored asset through parsing, component selection and rendered output. Compare a working case with a missing or blocked resource. Check headings, paragraphs and links immediately before and after the block, including consecutive embeds and translated content.
+
+Record the first divergence and the evidence in the existing audit. Missing parsed text belongs to the content adapter. Lost fields at render time belong to the renderer. Broken controls belong to the component. Send disputed meaning to editorial review. Keep a host-specific adapter local. Propose a shared change only when the interaction or data contract warrants it. A catalog match or a passing file check alone cannot verify the reader experience.
+
 ## Decide module necessity separately
 
 Shared availability does not require every page to use FAQ, steps, scenarios, comparison or CTA. Check real page intent, useful information and supported behavior. Omit modules with no truthful relevant content. Do not invent tasks, fill slots, repeat generic copy with renamed subjects, or mechanically match word counts. Preserve meaningful facts and limits.

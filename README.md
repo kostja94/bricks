@@ -167,6 +167,15 @@ Skill entry points route work; references maintain detailed rules, and the templ
 
 Public releases contain generic guidance and fictional examples only. Preserve the repository's public author and project links, but exclude client identities, internal URLs, workstation paths, credentials and copied project decisions. Bricks must run without access to the author's local knowledge or execution folders. Retired execution playbooks must not remain parallel maintained copies; external indexes may locate Bricks without duplicating its workflow rules.
 
+### Article media progress
+
+The [article layout reference](skills/component-builder/references/components/article-content-layout.md) connects reader tasks to existing components. Use the [audit workflow](skills/component-auditor/references/workflow.md) to verify consumer behavior. The [catalog](catalog/components.json) owns reference IDs and paths. A consumer records only the contracts it implements, with evidence in its own project. A reference alone cannot establish support in a particular renderer.
+
+- First, check external embeds and large image viewing against real articles. Verify neighboring text, keyboard access and a usable fallback before proposing a new contract.
+- Next, compare side-by-side outputs, playback controls and chart alternatives. Separate shared behavior from provider or theme variants. Revisit document and spatial viewers when a concrete task requires them.
+
+These are review priorities. Catalog additions require a separate scope decision.
+
 ## Development
 
 ```bash

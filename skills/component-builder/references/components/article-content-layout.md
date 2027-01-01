@@ -15,6 +15,19 @@ Select from title context, metadata, cover media, summary, table of contents, pr
 - Keep heading anchors, visible content, metadata, and structured publishing data consistent.
 - Treat rich HTML and embeds as a security boundary.
 
+## Media handoff
+
+Start with the reader's task, the asset and the intended position. Check the host's existing primitives and content model before choosing a component. Keep author-controlled meaning separate from display variants. Record decisions in the existing project inventory.
+
+| Reader task | Reuse first | Check before accepting |
+| --- | --- | --- |
+| Inspect a category map | A figure with an accessible original and nearby group descriptions | Small labels remain inspectable. Group order does not imply a ranking. |
+| Compare outputs | Aligned images or a [comparison table](comparison-table.md) for shared criteria | Keep input, scale and labels comparable. A [carousel](carousel.md) that hides the other result may defeat comparison. |
+| Check an external statement | Attributed context and a source link, with an approved embed if needed | Sharing the article and viewing its source are separate actions. Keep the article usable when loading is denied. |
+| Follow a timed demonstration | Existing player with language-appropriate alternatives | Verify placement, controls, captions or transcript and a recoverable failure path. |
+
+Distinguish inline, standalone, article-level and cover positions. If only a different position is supported, return the mismatch to the author. A fallback must preserve the task. A poster alone cannot demonstrate motion. Use the host format without introducing a required CMS dependency.
+
 ## Verify
 
 Test short and long content, missing metadata, long titles, narrow screens, keyboard navigation, heading anchors, code and table overflow, media failure, embeds, and print or reader modes where relevant.
