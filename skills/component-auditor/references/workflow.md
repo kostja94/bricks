@@ -25,7 +25,7 @@ If project rules, recorded decisions or implementation evidence conflict, record
 For each affected placement, follow one reader task from the authored asset through parsing, component selection and rendered output. Compare a working case with a missing or blocked resource. Check headings, paragraphs and links immediately before and after the block, including consecutive embeds and translated content.
 
 - **Image** — Compare the authored original with the narrow view. Can a reader identify both the selected item and the action? If enlargement is offered, follow it by keyboard and return to the same passage. Check the caption and text equivalent with images unavailable.
-- **X post** — Compare an inline citation with a standalone post. Check disabled embeds, blocked requests and a loaded widget without a visible post separately. Verify source identity and the next two paragraphs or heading. A successful script request alone proves nothing about which post the reader saw.
+- **X post** — Start with embeds disabled. Then block the shared script, allow it on a later mount and stall one of two posts. Verify independent source links, adjacent prose and cleanup when a post changes. Distinguish a mounted frame from readable content. A linked image pointing to a post must retain its image and destination.
 
 **Automate the boundary check in the host test suite.** Place a linked thumbnail before two distinct source posts, a qualification, an inline citation, a heading and a final link. Run the same input with embeds on and off. Compare visible text, roles and destinations in order. Scope each caption and original link to its figure and each post ID to its own block. Ignore theme classes and attribute order. Count occurrences to detect duplicate passages.
 

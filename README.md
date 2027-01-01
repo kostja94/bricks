@@ -174,7 +174,7 @@ The [article layout reference](skills/component-builder/references/components/ar
 3A defines the image and external post review in the existing references. Review status follows.
 
 - 3B defines ordered assertions and negative controls in the audit workflow. Run them in the consuming renderer.
-- 3C Test large-image inspection, keyboard return and unavailable posts. Extend existing controls only for demonstrated gaps.
+- 3C separates figure navigation from inspection and keeps provider failures local to each embed. Use the existing layout and modal references.
 - 3D Pilot these checks with authorized articles. Keep host fixes local and bring recurring interaction failures back to the audit.
 
 - Next, compare side-by-side outputs, playback controls and chart alternatives. Separate shared behavior from provider or theme variants. Revisit document and spatial viewers when a concrete task requires them.
