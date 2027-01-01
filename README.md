@@ -171,9 +171,9 @@ Public releases contain generic guidance and fictional examples only. Preserve t
 
 The [article layout reference](skills/component-builder/references/components/article-content-layout.md) connects reader tasks to existing components. Use the [audit workflow](skills/component-auditor/references/workflow.md) to verify consumer behavior. The [catalog](catalog/components.json) owns reference IDs and paths. A consumer records only the contracts it implements, with evidence in its own project. A reference alone cannot establish support in a particular renderer.
 
-3A defines the image and external post review in the existing references. Pending work follows.
+3A defines the image and external post review in the existing references. Review status follows.
 
-- 3B Trace a linked figure and adjacent posts through parsing. Compare surrounding text and the destination of each link.
+- 3B defines ordered assertions and negative controls in the audit workflow. Run them in the consuming renderer.
 - 3C Test large-image inspection, keyboard return and unavailable posts. Extend existing controls only for demonstrated gaps.
 - 3D Pilot these checks with authorized articles. Keep host fixes local and bring recurring interaction failures back to the audit.
 

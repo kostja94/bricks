@@ -27,6 +27,10 @@ For each affected placement, follow one reader task from the authored asset thro
 - **Image** — Compare the authored original with the narrow view. Can a reader identify both the selected item and the action? If enlargement is offered, follow it by keyboard and return to the same passage. Check the caption and text equivalent with images unavailable.
 - **X post** — Compare an inline citation with a standalone post. Check disabled embeds, blocked requests and a loaded widget without a visible post separately. Verify source identity and the next two paragraphs or heading. A successful script request alone proves nothing about which post the reader saw.
 
+**Automate the boundary check in the host test suite.** Place a linked thumbnail before two distinct source posts, a qualification, an inline citation, a heading and a final link. Run the same input with embeds on and off. Compare visible text, roles and destinations in order. Scope each caption and original link to its figure and each post ID to its own block. Ignore theme classes and attribute order. Count occurrences to detect duplicate passages.
+
+Use swapped IDs, a wrong original and a deleted qualification as negative controls. Keep code samples and lookalike domains as ordinary content. Static rendering can verify fallback markup but cannot establish remote availability, focus return or actual legibility.
+
 Record the first divergence and the evidence in the existing audit. Missing parsed text belongs to the content adapter. Lost fields at render time belong to the renderer. Broken controls belong to the component. Send disputed meaning to editorial review. Keep a host-specific adapter local. Propose a shared change only when the interaction or data contract warrants it. A catalog match or a passing file check alone cannot verify the reader experience.
 
 ## Decide module necessity separately
