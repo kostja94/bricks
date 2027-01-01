@@ -31,6 +31,10 @@ For each affected placement, follow one reader task from the authored asset thro
 
 Use swapped IDs, a wrong original and a deleted qualification as negative controls. Keep code samples and lookalike domains as ordinary content. Static rendering can verify fallback markup but cannot establish remote availability, focus return or actual legibility.
 
+When replaying a real passage, record any format conversion. Compare the authored image URL, the browser-selected resource at each viewport and the navigation target independently. A working original can mask a broken preview. Check the accessible name even when the linked image fails.
+
+Compare occurrences in reading order across disabled, blocked and live states. A repeated inline citation, two consecutive replies and a later correction can refer to one account. Match each visible post to its intended ID after scrolling. Neither a first-frame height of zero nor a successful script response settles the outcome. Keep live checks separate from deterministic regression tests.
+
 Record the first divergence and the evidence in the existing audit. Missing parsed text belongs to the content adapter. Lost fields at render time belong to the renderer. Broken controls belong to the component. Send disputed meaning to editorial review. Keep a host-specific adapter local. Propose a shared change only when the interaction or data contract warrants it. A catalog match or a passing file check alone cannot verify the reader experience.
 
 ## Decide module necessity separately
