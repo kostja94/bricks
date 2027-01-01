@@ -171,7 +171,12 @@ Public releases contain generic guidance and fictional examples only. Preserve t
 
 The [article layout reference](skills/component-builder/references/components/article-content-layout.md) connects reader tasks to existing components. Use the [audit workflow](skills/component-auditor/references/workflow.md) to verify consumer behavior. The [catalog](catalog/components.json) owns reference IDs and paths. A consumer records only the contracts it implements, with evidence in its own project. A reference alone cannot establish support in a particular renderer.
 
-- First, check external embeds and large image viewing against real articles. Verify neighboring text, keyboard access and a usable fallback before proposing a new contract.
+3A defines the image and external post review in the existing references. Pending work follows.
+
+- 3B Trace a linked figure and adjacent posts through parsing. Compare surrounding text and the destination of each link.
+- 3C Test large-image inspection, keyboard return and unavailable posts. Extend existing controls only for demonstrated gaps.
+- 3D Pilot these checks with authorized articles. Keep host fixes local and bring recurring interaction failures back to the audit.
+
 - Next, compare side-by-side outputs, playback controls and chart alternatives. Separate shared behavior from provider or theme variants. Revisit document and spatial viewers when a concrete task requires them.
 
 These are review priorities. Catalog additions require a separate scope decision.

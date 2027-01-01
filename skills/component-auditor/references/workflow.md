@@ -24,6 +24,9 @@ If project rules, recorded decisions or implementation evidence conflict, record
 
 For each affected placement, follow one reader task from the authored asset through parsing, component selection and rendered output. Compare a working case with a missing or blocked resource. Check headings, paragraphs and links immediately before and after the block, including consecutive embeds and translated content.
 
+- **Image** — Compare the authored original with the narrow view. Can a reader identify both the selected item and the action? If enlargement is offered, follow it by keyboard and return to the same passage. Check the caption and text equivalent with images unavailable.
+- **X post** — Compare an inline citation with a standalone post. Check disabled embeds, blocked requests and a loaded widget without a visible post separately. Verify source identity and the next two paragraphs or heading. A successful script request alone proves nothing about which post the reader saw.
+
 Record the first divergence and the evidence in the existing audit. Missing parsed text belongs to the content adapter. Lost fields at render time belong to the renderer. Broken controls belong to the component. Send disputed meaning to editorial review. Keep a host-specific adapter local. Propose a shared change only when the interaction or data contract warrants it. A catalog match or a passing file check alone cannot verify the reader experience.
 
 ## Decide module necessity separately

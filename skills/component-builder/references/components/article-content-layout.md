@@ -28,6 +28,12 @@ Start with the reader's task, the asset and the intended position. Check the hos
 
 Distinguish inline, standalone, article-level and cover positions. If only a different position is supported, return the mismatch to the author. A fallback must preserve the task. A poster alone cannot demonstrate motion. Use the host format without introducing a required CMS dependency.
 
+### Inspect a figure or a source post
+
+For a screenshot, identify the control and the scope of its action. For a dense map, locate a group at reading width and inspect a label at full size. Reuse a linked original when it suffices. If an overlay is needed, provide a named trigger, keyboard dismissal and focus return to that trigger. Keep the caption associated with the correct image. Provide equivalent group names or values in readable text.
+
+For an X post, distinguish an inline citation from a request to show the post in place. Keep attribution, essential context and a descriptive source link outside the provider-controlled area. Check that the intended post appears and keyboard navigation can continue to the next paragraph. If the source itself disappears, flag the claim for the author.
+
 ## Verify
 
 Test short and long content, missing metadata, long titles, narrow screens, keyboard navigation, heading anchors, code and table overflow, media failure, embeds, and print or reader modes where relevant.
