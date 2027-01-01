@@ -177,7 +177,11 @@ The [article layout reference](skills/component-builder/references/components/ar
 - 3C separates figure navigation from inspection and keeps provider failures local to each embed. Use the existing layout and modal references.
 - 3D folds article pilot findings into the existing audit. Check resolved image sources separately from link destinations and preserve every citation in context.
 
-- Next, compare side-by-side outputs, playback controls and chart alternatives. Separate shared behavior from provider or theme variants. Revisit document and spatial viewers when a concrete task requires them.
+Pending article media reviews
+
+- P1 Images and X embeds. Check narrow-screen inspection of dense figures, aligned comparisons and focus return. Check reading order and source access when adjacent posts resize or disappear.
+- P1 Video, audio and animated images. Review keyboard playback, captions, transcripts, pause and reduced motion. Separate shared behavior from provider and theme variants.
+- P2 Charts, interactive tools, downloads and spatial viewers. Use actual tasks to check accessible values, keyboard alternatives and file access before proposing new components.
 
 These are review priorities. Catalog additions require a separate scope decision.
 
